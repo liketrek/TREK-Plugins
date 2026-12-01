@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T11:09:32.081Z",
+  "generatedAt": "2026-12-01T21:24:30.728Z",
   "plugins": [
     {
       "id": "airbnb-mcp",
@@ -113,7 +113,7 @@
       "reviewedAt": "2026-11-23",
       "boundOwner": "jjahn-source",
       "authorPublicKey": "FTyD1ozI9RHZrPNyAFUQq/AEipEuv9EoxCr3677sfN4=",
-      "downloadCount": 987,
+      "downloadCount": 1001,
       "screenshotUrl": "https://raw.githubusercontent.com/jjahn-source/trek-plugin-airbnb-mcp/259f9ec35a85a60a5ecc9dfa04103d185549cf07/docs/screenshot.png"
     },
     {
@@ -219,7 +219,7 @@
       "reviewedAt": "2026-09-07",
       "boundOwner": "imusic-487",
       "icon": "Search",
-      "downloadCount": 474,
+      "downloadCount": 475,
       "screenshotUrl": "https://raw.githubusercontent.com/imusic-487/Trek-Amap-search/b7b2c789bd5463628c938dd30fef87dd1d17254d/docs/screenshot.png"
     },
     {
@@ -267,7 +267,7 @@
       "reviewedAt": "2026-08-24",
       "boundOwner": "jubnl",
       "authorPublicKey": "YgFVo9ES55xz9m0/0Thh5sgx/IlVaaU2r0hScEawgiA=",
-      "downloadCount": 896,
+      "downloadCount": 897,
       "screenshotUrl": "https://raw.githubusercontent.com/jubnl/Trek_Plugin-Budget_Table/dae7696f71fea512dbf2c11be5bc066c3917c0e1/docs/screenshot.png"
     },
     {
@@ -348,7 +348,7 @@
       "authorPublicKey": "uMHwp7oHtdz7DIpkW4H0yZFMuyAxmVajzKh4079jiwA=",
       "reviewedAt": "2026-12-01",
       "boundOwner": "raduwolf12",
-      "downloadCount": 687,
+      "downloadCount": 699,
       "screenshotUrl": "https://raw.githubusercontent.com/raduwolf12/community-trips/8643522842c5c11c43749a092035e90ec9da14d7/docs/screenshot.png"
     },
     {
@@ -468,7 +468,7 @@
       "reviewedAt": "2026-11-23",
       "boundOwner": "raduwolf12",
       "authorPublicKey": "uMHwp7oHtdz7DIpkW4H0yZFMuyAxmVajzKh4079jiwA=",
-      "downloadCount": 1274,
+      "downloadCount": 1294,
       "screenshotUrl": "https://raw.githubusercontent.com/raduwolf12/featured-guides/72b70710a893fdb490216251e05d327fdeed58c6/docs/screenshot.png"
     },
     {
@@ -512,7 +512,7 @@
       "reviewedAt": "2026-11-23",
       "boundOwner": "Tangerineeew",
       "authorPublicKey": "60+uJ+VDgdpd0llxuUGKbZ3asMH4S+wHGKmO4d+bwfE=",
-      "downloadCount": 168,
+      "downloadCount": 172,
       "screenshotUrl": "https://raw.githubusercontent.com/Tangerineeew/fieldnotes/6cb705ddeadb1cf09e8000bac5eb61fc720033e1/docs/screenshot.png"
     },
     {
@@ -566,7 +566,7 @@
       "reviewedAt": "2026-11-23",
       "boundOwner": "Tangerineeew",
       "authorPublicKey": "60+uJ+VDgdpd0llxuUGKbZ3asMH4S+wHGKmO4d+bwfE=",
-      "downloadCount": 114,
+      "downloadCount": 116,
       "screenshotUrl": "https://raw.githubusercontent.com/Tangerineeew/fieldnotes-trip/2aa1889ea9c63137eea3bd65987bc7600f395033/docs/screenshot.png"
     },
     {
@@ -601,7 +601,7 @@
       "authorPublicKey": "2FFQ7tGo/u61F7Sy8NnsNLeWQuNzDhxTso3xlh/MOnE=",
       "reviewedAt": "2026-10-03",
       "boundOwner": "Thewhitelight",
-      "downloadCount": 253,
+      "downloadCount": 254,
       "screenshotUrl": "https://raw.githubusercontent.com/Thewhitelight/trek-plugin-flight-map/a622ac5eeda8b4106460e00a45440c6e905e1669/docs/screenshot.png"
     },
     {
@@ -658,7 +658,7 @@
       "authorPublicKey": "DJDfduAyHs2Ja/xhOyMkbCAcreMZZyKuz70PqTyfYM0=",
       "reviewedAt": "2026-08-29",
       "boundOwner": "fbnlrz",
-      "downloadCount": 2607,
+      "downloadCount": 2612,
       "screenshotUrl": "https://raw.githubusercontent.com/fbnlrz/trek-track/91ab484ee4d7a8168cb8f25ef34d2acd061858a7/docs/screenshot.png"
     },
     {
@@ -811,7 +811,7 @@
       ],
       "reviewedAt": "2026-10-12",
       "boundOwner": "mauriceboe",
-      "downloadCount": 1733,
+      "downloadCount": 1736,
       "screenshotUrl": "https://raw.githubusercontent.com/mauriceboe/trek-plugin-koffi/9ef324a66ff046cb0e4d509be1d3e928b6e5413e/docs/screenshot.png"
     },
     {
@@ -869,7 +869,7 @@
       "authorPublicKey": "ydD/02TVm0yR4mkvmsUmstBO+PJLzl1Wkei2EDbkSeM=",
       "reviewedAt": "2026-07-18",
       "boundOwner": "geracobo",
-      "downloadCount": 673,
+      "downloadCount": 674,
       "screenshotUrl": "https://raw.githubusercontent.com/geracobo/trek-plugin-reservations/86133d7a61b7b63dc51aafd2aeb85d1257e1df70/docs/screenshot.png"
     },
     {
@@ -902,7 +902,7 @@
       ],
       "reviewedAt": "2026-11-23",
       "boundOwner": "karmazin",
-      "downloadCount": 10,
+      "downloadCount": 11,
       "screenshotUrl": "https://raw.githubusercontent.com/karmazin/simcardo-connectivity/5f955b0af5124ae1894d313efb08792c6c05dde3/docs/screenshot.png"
     },
     {
@@ -1015,7 +1015,7 @@
       "authorPublicKey": "YgFVo9ES55xz9m0/0Thh5sgx/IlVaaU2r0hScEawgiA=",
       "reviewedAt": "2026-09-03",
       "boundOwner": "jubnl",
-      "downloadCount": 556,
+      "downloadCount": 558,
       "screenshotUrl": "https://raw.githubusercontent.com/jubnl/trek-plugin-sundial/920d20b7ca0c41eeb2129a2e3687c96a312c959d/docs/screenshot.png"
     },
     {
@@ -1048,7 +1048,7 @@
       "authorPublicKey": "Az4JdBflmmK3yd0DyDOtqyI4xZKhzlY85qsJ1Nq7es8=",
       "reviewedAt": "2026-11-23",
       "boundOwner": "hermanmak",
-      "downloadCount": 25,
+      "downloadCount": 30,
       "screenshotUrl": "https://raw.githubusercontent.com/hermanmak/trek-plugin-sure-sync/4d8bf4ac2d5f1361c4eaf315535f81f4229931e6/docs/screenshot.png"
     },
     {
@@ -1120,7 +1120,7 @@
       "reviewedAt": "2026-09-24",
       "boundOwner": "raduwolf12",
       "authorPublicKey": "uMHwp7oHtdz7DIpkW4H0yZFMuyAxmVajzKh4079jiwA=",
-      "downloadCount": 1092,
+      "downloadCount": 1097,
       "screenshotUrl": "https://raw.githubusercontent.com/raduwolf12/transport-search/a446a4f93401a52c2fa72cc1b90f560de8aa69ce/docs/screenshot.png"
     },
     {
@@ -1222,7 +1222,7 @@
       "authorPublicKey": "cHGGbMUgriL8EZz53gX/IQvJSUSpZl/MHoyZfQrts/s=",
       "reviewedAt": "2026-11-23",
       "boundOwner": "iscodeminister",
-      "downloadCount": 66,
+      "downloadCount": 75,
       "screenshotUrl": "https://raw.githubusercontent.com/iscodeminister/trek-plugin-trek-pdf/47fe593f0c8e2b7ca73957f5fa4c7ace4994bb2c/docs/screenshot.png"
     },
     {
@@ -1290,7 +1290,7 @@
       "authorPublicKey": "3E5NoGUyeqLwKxVOj9JOGHS1LCCnwRm85M0u/cZcxF4=",
       "reviewedAt": "2026-10-25",
       "boundOwner": "aangelisc",
-      "downloadCount": 955,
+      "downloadCount": 966,
       "screenshotUrl": "https://raw.githubusercontent.com/aangelisc/trek-timeline/5a776fc4cc1cfeb6b407451d08b5d6720c8abb5b/docs/screenshot.png"
     },
     {
@@ -1391,7 +1391,7 @@
       "reviewedAt": "2026-08-27",
       "boundOwner": "fbnlrz",
       "authorPublicKey": "DJDfduAyHs2Ja/xhOyMkbCAcreMZZyKuz70PqTyfYM0=",
-      "downloadCount": 671,
+      "downloadCount": 672,
       "screenshotUrl": "https://raw.githubusercontent.com/fbnlrz/trek-x-japan/438d7477a2b24f43c1ed7eec4f3dacc8956e2c13/docs/screenshot.png"
     },
     {
@@ -1522,7 +1522,7 @@
       "icon": "Images",
       "reviewedAt": "2026-11-23",
       "boundOwner": "raduwolf12",
-      "downloadCount": 538,
+      "downloadCount": 539,
       "screenshotUrl": "https://raw.githubusercontent.com/raduwolf12/trip-gallery/d04c9bf925b243fe186d92a7be456771fa416927/docs/screenshot.png"
     },
     {
@@ -1700,7 +1700,7 @@
       "icon": "PackageOpen",
       "reviewedAt": "2026-10-12",
       "boundOwner": "raduwolf12",
-      "downloadCount": 1307,
+      "downloadCount": 1316,
       "screenshotUrl": "https://raw.githubusercontent.com/raduwolf12/trip-importer/22209042965b2488072bacdfc637c6f661149ea6/docs/screenshot.png"
     },
     {
@@ -1788,7 +1788,7 @@
       "homepage": "https://github.com/raduwolf12/trip-research",
       "reviewedAt": "2026-11-23",
       "boundOwner": "raduwolf12",
-      "downloadCount": 1757,
+      "downloadCount": 1776,
       "screenshotUrl": "https://raw.githubusercontent.com/raduwolf12/trip-research/f699487c0e826725162bacd659adfc21ae12e860/docs/screenshot.png"
     },
     {
@@ -1875,7 +1875,7 @@
       "authorPublicKey": "EkFk+m48MXhjSsculkCdcgWxk2KRWPAbp2hilS7b9Vk=",
       "reviewedAt": "2026-11-23",
       "boundOwner": "RenzoBeux",
-      "downloadCount": 876,
+      "downloadCount": 890,
       "screenshotUrl": "https://raw.githubusercontent.com/RenzoBeux/TREK-trip-segments/6625a022de40dedfb4f793936e61c76b9ed7b74f/docs/screenshot.png"
     },
     {
@@ -1932,7 +1932,7 @@
       "authorPublicKey": "4QeCOm8gMfcoZdjIznao2KV10NSS7u/0AYn+6FA6/Oo=",
       "reviewedAt": "2026-10-12",
       "boundOwner": "mauriceboe",
-      "downloadCount": 1863,
+      "downloadCount": 1871,
       "screenshotUrl": "https://raw.githubusercontent.com/mauriceboe/trek-plugin-trip-todos/48a1c78cc6f5118ec82c0be4b12474f06bc1a29d/docs/screenshot.png"
     },
     {
@@ -1968,7 +1968,7 @@
       ],
       "reviewedAt": "2026-10-06",
       "boundOwner": "EvkohLand",
-      "downloadCount": 84,
+      "downloadCount": 85,
       "screenshotUrl": "https://raw.githubusercontent.com/EvkohLand/TrekPluginVanlife/84cc8d0889e77ce0abe7a354affc2de564bcc7a8/docs/screenshot.png"
     },
     {
@@ -1998,7 +1998,7 @@
       "authorPublicKey": "aDa+TpzbEkDSh+eOcY6+//98l3LhnaxGxzJgYuqDGAE=",
       "reviewedAt": "2026-11-25",
       "boundOwner": "sy-records",
-      "downloadCount": 53,
+      "downloadCount": 60,
       "screenshotUrl": "https://raw.githubusercontent.com/sy-records/trek-plugin-visa-manager/2de72f3f30a070e1b22adca0964214d3a10bb94b/docs/screenshot.png"
     },
     {
@@ -2028,7 +2028,7 @@
       "authorPublicKey": "qm16jmvuqyG+JN0B5ivp0AP1D3Cp3CgF2yX97HG/XxM=",
       "reviewedAt": "2026-09-05",
       "boundOwner": "danl12353231",
-      "downloadCount": 189,
+      "downloadCount": 191,
       "screenshotUrl": "https://raw.githubusercontent.com/danl12353231/TREK-Wanderlog-plugin/3cda67ee5f0131419bcf7f34c30b138d5edb1c4e/docs/screenshot.png"
     },
     {
@@ -2105,7 +2105,7 @@
       "homepage": "https://github.com/raduwolf12/wiki-place-context",
       "reviewedAt": "2026-11-23",
       "boundOwner": "raduwolf12",
-      "downloadCount": 1726,
+      "downloadCount": 1741,
       "screenshotUrl": "https://raw.githubusercontent.com/raduwolf12/wiki-place-context/72e89efa94a41810811ec228c048a38e30b32e6e/docs/screenshot.png"
     }
   ]
