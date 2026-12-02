@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T21:24:30.728Z",
+  "generatedAt": "2026-12-02T22:05:51.311Z",
   "plugins": [
     {
       "id": "airbnb-mcp",
@@ -2107,6 +2107,32 @@
       "boundOwner": "raduwolf12",
       "downloadCount": 1741,
       "screenshotUrl": "https://raw.githubusercontent.com/raduwolf12/wiki-place-context/72e89efa94a41810811ec228c048a38e30b32e6e/docs/screenshot.png"
+    },
+    {
+      "id": "year-wrap",
+      "name": "Year Wrap",
+      "author": "raduwolf",
+      "description": "Your travel year as a Wrapped-style story: swipeable full-screen slides for trips, days away, top trips, busiest month, places, spending, a travel personality and an optional AI-written story.",
+      "repo": "raduwolf12/year-wrap",
+      "type": "page",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "gitTag": "v1.0.0",
+          "commitSha": "b2fcf1f3d1bc58073c69ed8e2ff8aca1fb231a17",
+          "downloadUrl": "https://github.com/raduwolf12/year-wrap/releases/download/v1.0.0/plugin.zip",
+          "sha256": "1af9890adc10aee76714fc9df48023b37492051d19e1125dc9b2e3a7892d946d",
+          "trek": ">=4.0.0 <6.0.0",
+          "size": 51228,
+          "apiVersion": 1,
+          "nativeModules": false,
+          "publishedAt": "2026-12-02T21:28:04.828Z"
+        }
+      ],
+      "icon": "GalleryVerticalEnd",
+      "reviewedAt": "2026-12-02",
+      "boundOwner": "raduwolf12",
+      "screenshotUrl": "https://raw.githubusercontent.com/raduwolf12/year-wrap/b2fcf1f3d1bc58073c69ed8e2ff8aca1fb231a17/docs/screenshot.png"
     }
   ]
 }
