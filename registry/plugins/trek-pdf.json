@@ -7,6 +7,19 @@
   "type": "trip-page",
   "versions": [
     {
+      "version": "1.5.3",
+      "gitTag": "v1.5.3",
+      "commitSha": "27de8e148ab044adaae9419504199ed1c907d135",
+      "downloadUrl": "https://github.com/iscodeminister/trek-plugin-trek-pdf/releases/download/v1.5.3/plugin.zip",
+      "sha256": "d5674e2aee5c9f8a1020dfdf3ca145695769a8b1c5432a0817c1b3172b918b0b",
+      "trek": ">=4.0.0 <6.0.0",
+      "size": 15780609,
+      "apiVersion": 1,
+      "nativeModules": false,
+      "publishedAt": "2026-12-03T09:03:16.878Z",
+      "signature": "CX4YFDZzXMXcS5Wo2OUe2qk6Y2an0HcZ6+bc5g23O7BfOoiLuMJS4OTnxh4DtC6xuBH+1j8L8GK2NUnX6dN4Aw=="
+    },
+    {
       "version": "1.5.2",
       "gitTag": "v1.5.2",
       "commitSha": "47fe593f0c8e2b7ca73957f5fa4c7ace4994bb2c",
