@@ -7,6 +7,19 @@
   "type": "page",
   "versions": [
     {
+      "version": "1.1.2",
+      "gitTag": "v1.1.2",
+      "commitSha": "f1eca8ca5c6dfae4dc00547bd60eb80f246d268b",
+      "downloadUrl": "https://github.com/sy-records/trek-plugin-visa-manager/releases/download/v1.1.2/plugin.zip",
+      "sha256": "5d46fc5d33907a199c014f3e4aefc0323dee0788ed3c19fd8a50ca79fed3a952",
+      "trek": ">=5.0.0 <6.0.0",
+      "size": 71063,
+      "apiVersion": 1,
+      "nativeModules": false,
+      "publishedAt": "2026-12-09T04:27:34.384Z",
+      "signature": "WWmDwZPX8nLJZlY+zOn+dY23QRnVS6DQOUgO06AsyEQPL1a4K0Mevo09kjQCBBHw18qrHOMg1C+fkU/eQROKBg=="
+    },
+    {
       "version": "1.1.1",
       "gitTag": "v1.1.1",
       "commitSha": "2de72f3f30a070e1b22adca0964214d3a10bb94b",
