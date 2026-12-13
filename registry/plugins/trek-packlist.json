@@ -1,0 +1,26 @@
+{
+  "id": "trek-packlist",
+  "name": "Gear Closet",
+  "author": "Sebastian Fischer",
+  "description": "Keep a personal gear closet, build packing lists from it, share them with others and assign them to trips.",
+  "repo": "garbast/trek-packlist",
+  "type": "page",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "gitTag": "v0.1.0",
+      "commitSha": "4c74fe68917c9ca6a48680bd1b8bd93a417dcced",
+      "downloadUrl": "https://github.com/garbast/trek-packlist/releases/download/v0.1.0/plugin.zip",
+      "sha256": "ae786741cca8625742c6a4a40d11b5b3ea64969e043dc19608ffb69fc8b1e9bc",
+      "trek": ">=5.3.0 <6.0.0",
+      "size": 186687,
+      "apiVersion": 1,
+      "nativeModules": false,
+      "publishedAt": "2026-12-13T13:45:22.132Z",
+      "signature": "CIO7x9es4+s0XdxDf4QteaY2RHoYhT0lgoD16OXUF4y9HdxacckKrC8lt9gzhWMaq55pWB69ShntKy7yPvW4BA=="
+    }
+  ],
+  "icon": "Backpack",
+  "homepage": "https://github.com/garbast/trek-packlist",
+  "authorPublicKey": "/B2rlgNABMvWhf5NpA2ZNVkLvbgtJUXoCeBQscNSIF0="
+}
