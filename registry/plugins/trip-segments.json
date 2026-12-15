@@ -7,6 +7,19 @@
   "type": "trip-page",
   "versions": [
     {
+      "version": "1.4.1",
+      "gitTag": "v1.4.1",
+      "commitSha": "f2f5d0987de9e1f702c5baa43c8dd576f914a3f7",
+      "downloadUrl": "https://github.com/RenzoBeux/TREK-trip-segments/releases/download/v1.4.1/plugin.zip",
+      "sha256": "340e2c4c07e519ca50d913d8ee976bf78f495595d71fb45f06ebaf0e0539b7ad",
+      "trek": ">=4.1.0 <6.0.0",
+      "size": 45744,
+      "apiVersion": 1,
+      "nativeModules": false,
+      "publishedAt": "2026-12-15T08:17:44.484Z",
+      "signature": "zzh1dpjwHUIs+lTJeMnoJM8gWq3HtJUCsk6EDsdsO2aQawPY/do9l5YcZQ4br3d15FjgMTlgfSrhFvwbfGONCw=="
+    },
+    {
       "version": "1.4.0",
       "gitTag": "v1.4.0",
       "commitSha": "6625a022de40dedfb4f793936e61c76b9ed7b74f",
