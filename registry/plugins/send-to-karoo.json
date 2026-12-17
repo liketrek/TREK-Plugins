@@ -4,6 +4,7 @@
   "author": "Joel",
   "description": "Adds a button that sends a trip's tours to a Hammerhead Karoo as native routes.",
   "repo": "joe2824/send-to-karoo",
+  "homepage": "https://github.com/joe2824/send-to-karoo",
   "type": "trip-page",
   "versions": [
     {
