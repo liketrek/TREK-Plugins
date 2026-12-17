@@ -1,0 +1,35 @@
+{
+  "id": "send-to-karoo",
+  "name": "Karoo",
+  "author": "Joel",
+  "description": "Adds a button that sends a trip's tours to a Hammerhead Karoo as native routes.",
+  "repo": "joe2824/send-to-karoo",
+  "type": "trip-page",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "gitTag": "v1.0.0",
+      "commitSha": "5ec99779b03727778736f13fb6c34e139407a237",
+      "downloadUrl": "https://github.com/joe2824/send-to-karoo/releases/download/v1.0.0/plugin.zip",
+      "sha256": "fb85d7820bb90ee42964b23e3b8024109496463c072337749c4ba22764e4ad20",
+      "trek": ">=5.0.0 <6.0.0",
+      "size": 57493,
+      "apiVersion": 1,
+      "nativeModules": false,
+      "publishedAt": "2026-12-17T20:53:58.241Z",
+      "requiredAddons": [
+        "tours"
+      ],
+      "signature": "2aJZ+JpR2cEQwHTdzOEpCAMSj6bEwYF51swrcFhmQEM4llnqZ6uzNN8ao+lhmSWthzSoBwn2c6QI25rR0s6bCw=="
+    }
+  ],
+  "icon": "Bike",
+  "tags": [
+    "karoo",
+    "hammerhead",
+    "sram",
+    "cycling",
+    "gpx"
+  ],
+  "authorPublicKey": "+gmmgJlWCnQ9RwIGzvWA4tcr1NzSzPR4sQKQ/Bl3olc="
+}
