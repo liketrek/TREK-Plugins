@@ -10,18 +10,18 @@
     {
       "version": "1.0.0",
       "gitTag": "v1.0.0",
-      "commitSha": "5ec99779b03727778736f13fb6c34e139407a237",
+      "commitSha": "22035419f513fafc55908ce64371a73f195047e7",
       "downloadUrl": "https://github.com/joe2824/send-to-karoo/releases/download/v1.0.0/plugin.zip",
-      "sha256": "fb85d7820bb90ee42964b23e3b8024109496463c072337749c4ba22764e4ad20",
+      "sha256": "56ed9f63c76c12de4ed2e672e411875d0e04aa0a49186e4b441e7242585816a2",
       "trek": ">=5.0.0 <6.0.0",
-      "size": 57493,
+      "size": 57544,
       "apiVersion": 1,
       "nativeModules": false,
-      "publishedAt": "2026-12-17T20:53:58.241Z",
+      "publishedAt": "2026-12-17T21:23:15.627Z",
       "requiredAddons": [
         "tours"
       ],
-      "signature": "2aJZ+JpR2cEQwHTdzOEpCAMSj6bEwYF51swrcFhmQEM4llnqZ6uzNN8ao+lhmSWthzSoBwn2c6QI25rR0s6bCw=="
+      "signature": "8gAf9Wgq/vKB3pYlmvTqB+xcS/IU60tC8LkgtOC6Og4TC8Kc0brBntbIfoJiUwLtN9sahQwqYjmWLDf2XL8PBA=="
     }
   ],
   "icon": "Bike",
