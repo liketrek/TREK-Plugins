@@ -175,6 +175,11 @@
       "boundOwner": "joe2824",
       "repo": "joe2824/send-to-karoo",
       "firstReviewedAt": "2026-12-18"
+    },
+    "trek-packlist": {
+      "boundOwner": "garbast",
+      "repo": "garbast/trek-packlist",
+      "firstReviewedAt": "2026-12-18"
     }
   }
 }
