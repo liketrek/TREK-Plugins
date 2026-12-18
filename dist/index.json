@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T09:47:40.277Z",
+  "generatedAt": "2026-12-18T20:11:46.303Z",
   "plugins": [
     {
       "id": "airbnb-mcp",
@@ -873,6 +873,45 @@
       "screenshotUrl": "https://raw.githubusercontent.com/geracobo/trek-plugin-reservations/86133d7a61b7b63dc51aafd2aeb85d1257e1df70/docs/screenshot.png"
     },
     {
+      "id": "send-to-karoo",
+      "name": "Karoo",
+      "author": "Joel",
+      "description": "Adds a button that sends a trip's tours to a Hammerhead Karoo as native routes.",
+      "repo": "joe2824/send-to-karoo",
+      "homepage": "https://github.com/joe2824/send-to-karoo",
+      "type": "trip-page",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "gitTag": "v1.0.0",
+          "commitSha": "22035419f513fafc55908ce64371a73f195047e7",
+          "downloadUrl": "https://github.com/joe2824/send-to-karoo/releases/download/v1.0.0/plugin.zip",
+          "sha256": "56ed9f63c76c12de4ed2e672e411875d0e04aa0a49186e4b441e7242585816a2",
+          "trek": ">=5.0.0 <6.0.0",
+          "size": 57544,
+          "apiVersion": 1,
+          "nativeModules": false,
+          "publishedAt": "2026-12-17T21:23:15.627Z",
+          "requiredAddons": [
+            "tours"
+          ],
+          "signature": "8gAf9Wgq/vKB3pYlmvTqB+xcS/IU60tC8LkgtOC6Og4TC8Kc0brBntbIfoJiUwLtN9sahQwqYjmWLDf2XL8PBA=="
+        }
+      ],
+      "icon": "Bike",
+      "tags": [
+        "karoo",
+        "hammerhead",
+        "sram",
+        "cycling",
+        "gpx"
+      ],
+      "authorPublicKey": "+gmmgJlWCnQ9RwIGzvWA4tcr1NzSzPR4sQKQ/Bl3olc=",
+      "reviewedAt": "2026-12-18",
+      "boundOwner": "joe2824",
+      "screenshotUrl": "https://raw.githubusercontent.com/joe2824/send-to-karoo/22035419f513fafc55908ce64371a73f195047e7/docs/screenshot.png"
+    },
+    {
       "id": "simcardo-connectivity",
       "name": "Travel eSIM by Simcardo",
       "author": "Simcardo",
@@ -880,6 +919,18 @@
       "repo": "karmazin/simcardo-connectivity",
       "type": "trip-page",
       "versions": [
+        {
+          "version": "0.1.1",
+          "gitTag": "v0.1.1",
+          "commitSha": "c7d0f87c05b345ebc86b8a8072ff1906ea1d739e",
+          "downloadUrl": "https://github.com/karmazin/simcardo-connectivity/releases/download/v0.1.1/plugin.zip",
+          "sha256": "4ef1f611eb63cc61cc75b30b02b22a9c1f23c55055cecb6eb48e83773e2a71ee",
+          "trek": ">=5.1.4 <5.2.0 || 5.3.0",
+          "size": 21683,
+          "apiVersion": 1,
+          "nativeModules": false,
+          "publishedAt": "2026-12-13T18:30:08.096Z"
+        },
         {
           "version": "0.1.0",
           "gitTag": "v0.1.0",
@@ -903,7 +954,7 @@
       "reviewedAt": "2026-11-23",
       "boundOwner": "karmazin",
       "downloadCount": 18,
-      "screenshotUrl": "https://raw.githubusercontent.com/karmazin/simcardo-connectivity/5f955b0af5124ae1894d313efb08792c6c05dde3/docs/screenshot.png"
+      "screenshotUrl": "https://raw.githubusercontent.com/karmazin/simcardo-connectivity/c7d0f87c05b345ebc86b8a8072ff1906ea1d739e/docs/screenshot.png"
     },
     {
       "id": "suica-saver",
@@ -1182,6 +1233,39 @@
       "boundOwner": "jubnl",
       "downloadCount": 210,
       "screenshotUrl": "https://raw.githubusercontent.com/jubnl/trek-gotify/203e1599b0c18552ed2605de532ba88f22931406/docs/screenshot.png"
+    },
+    {
+      "id": "trek-packlist-trip",
+      "name": "Gear",
+      "author": "Sebastian Fischer",
+      "description": "Trip tab for Gear Closet: see the packing lists of all trip members and tick off your own gear.",
+      "repo": "garbast/trek-packlist-trip",
+      "type": "trip-page",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "gitTag": "v0.4.0",
+          "commitSha": "83e6084f40269a6d0b03c952f9fccd2f2b76405e",
+          "downloadUrl": "https://github.com/garbast/trek-packlist-trip/releases/download/v0.4.0/plugin.zip",
+          "sha256": "a4296e8de7c3473329c5c7c844438df458ddb8e54fa8796d0f008980ebfa8f9f",
+          "trek": ">=5.3.0 <6.0.0",
+          "size": 154112,
+          "apiVersion": 1,
+          "nativeModules": false,
+          "publishedAt": "2026-12-17T18:18:31.874Z",
+          "pluginDependencies": [
+            {
+              "id": "trek-packlist",
+              "version": ">=0.4.0 <0.5.0"
+            }
+          ],
+          "signature": "D3iLWv6Q8dhYzspQkiRmo/L6a688IJ2yflFLYVmrBf/sX/l55tGpV49hk6+lqz3TxAwPAJAZSQIDy7fw3Lt2Bg=="
+        }
+      ],
+      "icon": "ListChecks",
+      "homepage": "https://github.com/garbast/trek-packlist-trip",
+      "authorPublicKey": "/B2rlgNABMvWhf5NpA2ZNVkLvbgtJUXoCeBQscNSIF0=",
+      "screenshotUrl": "https://raw.githubusercontent.com/garbast/trek-packlist-trip/83e6084f40269a6d0b03c952f9fccd2f2b76405e/docs/screenshot.png"
     },
     {
       "id": "trek-pdf",
@@ -1813,6 +1897,19 @@
       "type": "trip-page",
       "versions": [
         {
+          "version": "1.5.0",
+          "gitTag": "v1.5.0",
+          "commitSha": "91e6f57d77ca34eb525760f4013ea834e9d51e56",
+          "downloadUrl": "https://github.com/RenzoBeux/TREK-trip-segments/releases/download/v1.5.0/plugin.zip",
+          "sha256": "b737327aa9be5accb72d34fa99973f0aa9172aee092ea1c804e4099a42a3538b",
+          "trek": ">=4.1.0 <6.0.0",
+          "size": 48017,
+          "apiVersion": 1,
+          "nativeModules": false,
+          "publishedAt": "2026-12-18T10:56:22.692Z",
+          "signature": "pHleRE6iaHL3OTjdzVl9pmY5uwG83Wzkn5uDgikBTFspmzwh4opdr9soJZ6z0dVoCNbQPZ82IbX7swoe3vT9Ag=="
+        },
+        {
           "version": "1.4.0",
           "gitTag": "v1.4.0",
           "commitSha": "6625a022de40dedfb4f793936e61c76b9ed7b74f",
@@ -1889,7 +1986,7 @@
       "reviewedAt": "2026-11-23",
       "boundOwner": "RenzoBeux",
       "downloadCount": 975,
-      "screenshotUrl": "https://raw.githubusercontent.com/RenzoBeux/TREK-trip-segments/6625a022de40dedfb4f793936e61c76b9ed7b74f/docs/screenshot.png"
+      "screenshotUrl": "https://raw.githubusercontent.com/RenzoBeux/TREK-trip-segments/91e6f57d77ca34eb525760f4013ea834e9d51e56/docs/screenshot.png"
     },
     {
       "id": "trip-todos",
