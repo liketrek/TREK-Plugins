@@ -1,0 +1,33 @@
+{
+  "id": "travel-passport",
+  "name": "Travel Passport",
+  "author": "rocker",
+  "description": "Customizable flight and hotel passport cards with world maps, travel statistics, and high-resolution photo export.",
+  "repo": "Rocker2102/trek-plugin-travel-passport",
+  "type": "page",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "gitTag": "v1.0.0",
+      "commitSha": "79f6c369e6725921d3d48238359fc887b1b5dd20",
+      "downloadUrl": "https://github.com/Rocker2102/trek-plugin-travel-passport/releases/download/v1.0.0/plugin.zip",
+      "sha256": "fe7ae65192661eba6a93ecd5b071d3bd9eda622ed3cdba3f5eeca68fe31f4ca3",
+      "trek": ">=4.0.0 <6.0.0",
+      "size": 634771,
+      "apiVersion": 1,
+      "nativeModules": false,
+      "publishedAt": "2026-12-22T15:04:19.578Z",
+      "signature": "k/CQmvT8vDjBwlWIE7IXbjE+EhM018rS1gfZvWlRl+wwy2qPUnFqzNQ7ICmKk/24dLCxXil/oe1fFYUQl2x0Bg=="
+    }
+  ],
+  "icon": "Stamp",
+  "homepage": "https://github.com/liketrek/TREK",
+  "tags": [
+    "passport",
+    "flights",
+    "hotels",
+    "statistics",
+    "map"
+  ],
+  "authorPublicKey": "l0U7MVDuAA+vJNBZL2gte7Otf/5XfVepHZd2K16cPxw="
+}
