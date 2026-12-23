@@ -1,0 +1,29 @@
+{
+  "id": "flight-prices",
+  "name": "Flights",
+  "author": "whentofly",
+  "description": "Compare round-trip fares for your trip dates and nearby days.",
+  "repo": "dimabalony/trek-plugin-flight-prices",
+  "type": "trip-page",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "gitTag": "v1.0.0",
+      "commitSha": "1c2e1322b46033609f49511bbe27ad1bbd8ab162",
+      "downloadUrl": "https://github.com/dimabalony/trek-plugin-flight-prices/releases/download/v1.0.0/plugin.zip",
+      "sha256": "9285f91d6c13c9fc7b4eeaeb8d9c67c28a701c8692b0911e72da42086648d19a",
+      "trek": ">=4.0.0 <6.0.0",
+      "size": 25718,
+      "apiVersion": 1,
+      "nativeModules": false,
+      "publishedAt": "2026-12-23T13:50:31.536Z"
+    }
+  ],
+  "icon": "Plane",
+  "homepage": "https://whentofly.io",
+  "tags": [
+    "flights",
+    "prices",
+    "travel"
+  ]
+}
