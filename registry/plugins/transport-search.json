@@ -7,6 +7,20 @@
   "type": "trip-page",
   "versions": [
     {
+      "version": "1.8.2",
+      "gitTag": "v1.8.2",
+      "commitSha": "597726f81aa44890269880409ff8fa48a788cdda",
+      "downloadUrl": "https://github.com/raduwolf12/transport-search/releases/download/v1.8.2/plugin.zip",
+      "sha256": "b87648644c4558742c1f33177e5214435f52e034e41224f62f991e74fbc14d2d",
+      "trek": ">=4.2.0 <6.0.0",
+      "size": 54937,
+      "apiVersion": 1,
+      "nativeModules": false,
+      "publishedAt": "2026-12-24T11:23:16.239Z",
+      "operatorEgress": true,
+      "signature": "o02Fjc9N/s7OpO3v4TGFzralTmbJdbndgHUU1YCujBqFeYduLxTLNywyeFrVxIBGOdnULsZmgHuf6ismzZ38DQ=="
+    },
+    {
       "version": "1.8.1",
       "gitTag": "v1.8.1",
       "commitSha": "a446a4f93401a52c2fa72cc1b90f560de8aa69ce",
