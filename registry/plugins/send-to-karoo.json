@@ -8,6 +8,22 @@
   "type": "trip-page",
   "versions": [
     {
+      "version": "1.0.1",
+      "gitTag": "v1.0.1",
+      "commitSha": "0c04a770e9c0fe43b6957f979de9859d4653adcc",
+      "downloadUrl": "https://github.com/joe2824/send-to-karoo/releases/download/v1.0.1/plugin.zip",
+      "sha256": "15abc82cb3da95f1de02e5c44a72b369984815da4cba228c3ed07bd0fc395766",
+      "trek": ">=5.0.0 <6.0.0",
+      "size": 62553,
+      "apiVersion": 1,
+      "nativeModules": false,
+      "publishedAt": "2026-12-20T08:10:54.624Z",
+      "requiredAddons": [
+        "tours"
+      ],
+      "signature": "wLGpl43gbiWzycWEWnlNIiei9HB+5gMkIgVp2ZGMu2VzSv9qQVpnQ955GAet+ujMD0IZHH0/SQXfhP8aNRTeAA=="
+    },
+    {
       "version": "1.0.0",
       "gitTag": "v1.0.0",
       "commitSha": "22035419f513fafc55908ce64371a73f195047e7",
