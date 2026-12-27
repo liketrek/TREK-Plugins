@@ -7,6 +7,19 @@
   "type": "page",
   "versions": [
     {
+      "version": "1.8.1",
+      "gitTag": "v1.8.1",
+      "commitSha": "622154241b8cca1a7b893faf260f46202c142d4f",
+      "downloadUrl": "https://github.com/raduwolf12/trip-importer/releases/download/v1.8.1/plugin.zip",
+      "sha256": "4a3e7b4942de33b4aff8add8d4700f0e091bbe5d8328d382b012d3cce127b52a",
+      "trek": ">=4.2.0 <6.0.0",
+      "size": 569691,
+      "apiVersion": 1,
+      "nativeModules": false,
+      "publishedAt": "2026-12-24T10:53:53.273Z",
+      "operatorEgress": true
+    },
+    {
       "version": "1.8.0",
       "gitTag": "v1.8.0",
       "commitSha": "22209042965b2488072bacdfc637c6f661149ea6",
