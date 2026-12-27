@@ -180,6 +180,11 @@
       "boundOwner": "garbast",
       "repo": "garbast/trek-packlist",
       "firstReviewedAt": "2026-12-18"
+    },
+    "travel-passport": {
+      "boundOwner": "Rocker2102",
+      "repo": "Rocker2102/trek-plugin-travel-passport",
+      "firstReviewedAt": "2026-12-27"
     }
   }
 }

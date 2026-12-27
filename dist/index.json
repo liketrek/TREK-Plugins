@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T10:14:13.061Z",
+  "generatedAt": "2026-12-27T00:54:46.461Z",
   "plugins": [
     {
       "id": "airbnb-mcp",
@@ -605,6 +605,36 @@
       "screenshotUrl": "https://raw.githubusercontent.com/Thewhitelight/trek-plugin-flight-map/a622ac5eeda8b4106460e00a45440c6e905e1669/docs/screenshot.png"
     },
     {
+      "id": "flight-prices",
+      "name": "Flights",
+      "author": "whentofly",
+      "description": "Compare round-trip fares for your trip dates and nearby days.",
+      "repo": "dimabalony/trek-plugin-flight-prices",
+      "type": "trip-page",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "gitTag": "v1.0.0",
+          "commitSha": "1c2e1322b46033609f49511bbe27ad1bbd8ab162",
+          "downloadUrl": "https://github.com/dimabalony/trek-plugin-flight-prices/releases/download/v1.0.0/plugin.zip",
+          "sha256": "9285f91d6c13c9fc7b4eeaeb8d9c67c28a701c8692b0911e72da42086648d19a",
+          "trek": ">=4.0.0 <6.0.0",
+          "size": 25718,
+          "apiVersion": 1,
+          "nativeModules": false,
+          "publishedAt": "2026-12-23T13:50:31.536Z"
+        }
+      ],
+      "icon": "Plane",
+      "homepage": "https://whentofly.io",
+      "tags": [
+        "flights",
+        "prices",
+        "travel"
+      ],
+      "screenshotUrl": "https://raw.githubusercontent.com/dimabalony/trek-plugin-flight-prices/1c2e1322b46033609f49511bbe27ad1bbd8ab162/docs/screenshot.png"
+    },
+    {
       "id": "flight-tracker",
       "name": "Flight Tracker",
       "author": "fbnlrz",
@@ -1112,6 +1142,20 @@
       "type": "trip-page",
       "versions": [
         {
+          "version": "1.8.2",
+          "gitTag": "v1.8.2",
+          "commitSha": "597726f81aa44890269880409ff8fa48a788cdda",
+          "downloadUrl": "https://github.com/raduwolf12/transport-search/releases/download/v1.8.2/plugin.zip",
+          "sha256": "b87648644c4558742c1f33177e5214435f52e034e41224f62f991e74fbc14d2d",
+          "trek": ">=4.2.0 <6.0.0",
+          "size": 54937,
+          "apiVersion": 1,
+          "nativeModules": false,
+          "publishedAt": "2026-12-24T11:23:16.239Z",
+          "operatorEgress": true,
+          "signature": "o02Fjc9N/s7OpO3v4TGFzralTmbJdbndgHUU1YCujBqFeYduLxTLNywyeFrVxIBGOdnULsZmgHuf6ismzZ38DQ=="
+        },
+        {
           "version": "1.8.1",
           "gitTag": "v1.8.1",
           "commitSha": "a446a4f93401a52c2fa72cc1b90f560de8aa69ce",
@@ -1173,7 +1217,43 @@
       "boundOwner": "raduwolf12",
       "authorPublicKey": "uMHwp7oHtdz7DIpkW4H0yZFMuyAxmVajzKh4079jiwA=",
       "downloadCount": 1242,
-      "screenshotUrl": "https://raw.githubusercontent.com/raduwolf12/transport-search/a446a4f93401a52c2fa72cc1b90f560de8aa69ce/docs/screenshot.png"
+      "screenshotUrl": "https://raw.githubusercontent.com/raduwolf12/transport-search/597726f81aa44890269880409ff8fa48a788cdda/docs/screenshot.png"
+    },
+    {
+      "id": "travel-passport",
+      "name": "Travel Passport",
+      "author": "rocker",
+      "description": "Customizable flight and hotel passport cards with world maps, travel statistics, and high-resolution photo export.",
+      "repo": "Rocker2102/trek-plugin-travel-passport",
+      "type": "page",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "gitTag": "v1.0.0",
+          "commitSha": "79f6c369e6725921d3d48238359fc887b1b5dd20",
+          "downloadUrl": "https://github.com/Rocker2102/trek-plugin-travel-passport/releases/download/v1.0.0/plugin.zip",
+          "sha256": "fe7ae65192661eba6a93ecd5b071d3bd9eda622ed3cdba3f5eeca68fe31f4ca3",
+          "trek": ">=4.0.0 <6.0.0",
+          "size": 634771,
+          "apiVersion": 1,
+          "nativeModules": false,
+          "publishedAt": "2026-12-22T15:04:19.578Z",
+          "signature": "k/CQmvT8vDjBwlWIE7IXbjE+EhM018rS1gfZvWlRl+wwy2qPUnFqzNQ7ICmKk/24dLCxXil/oe1fFYUQl2x0Bg=="
+        }
+      ],
+      "icon": "Stamp",
+      "homepage": "https://github.com/liketrek/TREK",
+      "tags": [
+        "passport",
+        "flights",
+        "hotels",
+        "statistics",
+        "map"
+      ],
+      "authorPublicKey": "l0U7MVDuAA+vJNBZL2gte7Otf/5XfVepHZd2K16cPxw=",
+      "reviewedAt": "2026-12-27",
+      "boundOwner": "Rocker2102",
+      "screenshotUrl": "https://raw.githubusercontent.com/Rocker2102/trek-plugin-travel-passport/79f6c369e6725921d3d48238359fc887b1b5dd20/docs/screenshot.png"
     },
     {
       "id": "trek-gotify",
@@ -1663,6 +1743,19 @@
       "type": "page",
       "versions": [
         {
+          "version": "1.8.1",
+          "gitTag": "v1.8.1",
+          "commitSha": "622154241b8cca1a7b893faf260f46202c142d4f",
+          "downloadUrl": "https://github.com/raduwolf12/trip-importer/releases/download/v1.8.1/plugin.zip",
+          "sha256": "4a3e7b4942de33b4aff8add8d4700f0e091bbe5d8328d382b012d3cce127b52a",
+          "trek": ">=4.2.0 <6.0.0",
+          "size": 569691,
+          "apiVersion": 1,
+          "nativeModules": false,
+          "publishedAt": "2026-12-24T10:53:53.273Z",
+          "operatorEgress": true
+        },
+        {
           "version": "1.8.0",
           "gitTag": "v1.8.0",
           "commitSha": "22209042965b2488072bacdfc637c6f661149ea6",
@@ -1830,7 +1923,7 @@
       "reviewedAt": "2026-10-12",
       "boundOwner": "raduwolf12",
       "downloadCount": 1508,
-      "screenshotUrl": "https://raw.githubusercontent.com/raduwolf12/trip-importer/22209042965b2488072bacdfc637c6f661149ea6/docs/screenshot.png"
+      "screenshotUrl": "https://raw.githubusercontent.com/raduwolf12/trip-importer/622154241b8cca1a7b893faf260f46202c142d4f/docs/screenshot.png"
     },
     {
       "id": "trip-research",
