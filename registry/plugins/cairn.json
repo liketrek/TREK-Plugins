@@ -1,0 +1,25 @@
+{
+  "id": "cairn",
+  "name": "Cairn",
+  "author": "Tangerineeew",
+  "description": "Compare places to stay, restaurants, events, tours and parking side by side, decide together, and add the one you pick to the trip.",
+  "repo": "Tangerineeew/cairn",
+  "type": "trip-page",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "gitTag": "v0.1.0",
+      "commitSha": "ae38e99e779c8606fd0329ce2668281c53fcfe28",
+      "downloadUrl": "https://github.com/Tangerineeew/cairn/releases/download/v0.1.0/plugin.zip",
+      "sha256": "38ae0fcfff86a8b83133eefc655359ce5d996962cdafa8502f2c607cf6c68580",
+      "trek": ">=5.0.0",
+      "size": 919542,
+      "apiVersion": 1,
+      "nativeModules": false,
+      "publishedAt": "2026-12-31T23:29:21.129Z",
+      "signature": "p4HweCoZCUxGDO2Z+KKyOQDphXbTcThMJ/Nxc1L7MTqIApKE7FHvntuFTRY94iiGRzw0L1YsdR6ML1b2tgSgCQ=="
+    }
+  ],
+  "icon": "Signpost",
+  "authorPublicKey": "60+uJ+VDgdpd0llxuUGKbZ3asMH4S+wHGKmO4d+bwfE="
+}
