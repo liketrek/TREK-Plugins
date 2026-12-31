@@ -7,6 +7,19 @@
   "type": "trip-page",
   "versions": [
     {
+      "version": "0.2.1",
+      "gitTag": "v0.2.1",
+      "commitSha": "0519ad86fe80269151368ec595fa41c1afc1390b",
+      "downloadUrl": "https://github.com/aangelisc/trek-timeline/releases/download/v0.2.1/plugin.zip",
+      "sha256": "4d752c5d5e2dc4c9c21bd448e498098d083376f1f3e3a464143a7634d3fdf4e3",
+      "trek": ">=4.0.0 <6.0.0",
+      "size": 51470,
+      "apiVersion": 1,
+      "nativeModules": false,
+      "publishedAt": "2026-12-31T13:26:01.102Z",
+      "signature": "JlbwIgrsXGEnKJSdYYodH+zKxkXSSYKhXoBPFcLChWhUMVhPk0TvI+fX2yulSDERMAR5AuCHBYp083heRmcqBg=="
+    },
+    {
       "version": "0.2.0",
       "gitTag": "v0.2.0",
       "commitSha": "5a776fc4cc1cfeb6b407451d08b5d6720c8abb5b",
