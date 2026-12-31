@@ -7,6 +7,25 @@
   "type": "trip-page",
   "versions": [
     {
+      "version": "0.3.6",
+      "gitTag": "v0.3.6",
+      "commitSha": "333b19055d93f2227d3e3c9d9a7c29887580f416",
+      "downloadUrl": "https://github.com/Tangerineeew/fieldnotes-trip/releases/download/v0.3.6/plugin.zip",
+      "sha256": "0b65501848d2549666e97a58902998a731e924362ef0bfa412456b2e0bf312ec",
+      "trek": ">=4.1.0",
+      "size": 2978978,
+      "apiVersion": 1,
+      "nativeModules": false,
+      "publishedAt": "2026-12-31T19:23:27.496Z",
+      "pluginDependencies": [
+        {
+          "id": "fieldnotes",
+          "version": ">=0.3.6"
+        }
+      ],
+      "signature": "l5ZGyCQfEDbxqwVbiNyYjsn5JRE6w0NpqSjFcwnd7siB1KnuIR19C1hMbY3AVjtt1RM0VDouj7a8SJF515suCw=="
+    },
+    {
       "version": "0.3.4",
       "gitTag": "v0.3.4",
       "commitSha": "2aa1889ea9c63137eea3bd65987bc7600f395033",
