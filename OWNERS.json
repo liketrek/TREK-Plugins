@@ -185,6 +185,11 @@
       "boundOwner": "Rocker2102",
       "repo": "Rocker2102/trek-plugin-travel-passport",
       "firstReviewedAt": "2026-12-27"
+    },
+    "rootaan-plan-check": {
+      "boundOwner": "stevemini8585",
+      "repo": "stevemini8585/rootaan-plan-check",
+      "firstReviewedAt": "2026-12-31"
     }
   }
 }

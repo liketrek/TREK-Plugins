@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T11:12:20.877Z",
+  "generatedAt": "2026-12-31T15:52:00.210Z",
   "plugins": [
     {
       "id": "airbnb-mcp",
@@ -904,6 +904,37 @@
       "screenshotUrl": "https://raw.githubusercontent.com/geracobo/trek-plugin-reservations/86133d7a61b7b63dc51aafd2aeb85d1257e1df70/docs/screenshot.png"
     },
     {
+      "id": "rootaan-plan-check",
+      "name": "Mobile Plan Check",
+      "author": "ROOTAAN",
+      "description": "Check trip dates and countries against your saved mobile plan. Compare on your TREK server. An optional external review page may earn ROOTAAN a commission.",
+      "repo": "stevemini8585/rootaan-plan-check",
+      "type": "trip-page",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "gitTag": "v1.1.0",
+          "commitSha": "a0d99c6c31ab5d05769307c98b7479586f4bd2f7",
+          "downloadUrl": "https://github.com/stevemini8585/rootaan-plan-check/releases/download/v1.1.0/plugin.zip",
+          "sha256": "4bfad5d325f9a03189bcb681bf17e736125102008625889d3944c7afb76ff514",
+          "trek": ">=5.3.0 <6.0.0",
+          "size": 22314,
+          "apiVersion": 1,
+          "nativeModules": false,
+          "publishedAt": "2026-12-19T19:02:19.043Z"
+        }
+      ],
+      "icon": "Smartphone",
+      "tags": [
+        "mobile",
+        "roaming",
+        "esim"
+      ],
+      "reviewedAt": "2026-12-31",
+      "boundOwner": "stevemini8585",
+      "screenshotUrl": "https://raw.githubusercontent.com/stevemini8585/rootaan-plan-check/a0d99c6c31ab5d05769307c98b7479586f4bd2f7/docs/screenshot.png"
+    },
+    {
       "id": "send-to-karoo",
       "name": "Karoo",
       "author": "Joel",
@@ -968,6 +999,18 @@
       "type": "trip-page",
       "versions": [
         {
+          "version": "0.1.2",
+          "gitTag": "v0.1.2",
+          "commitSha": "50da4731aa7cd572bcd783b4199b7f631d8d52a9",
+          "downloadUrl": "https://github.com/karmazin/simcardo-connectivity/releases/download/v0.1.2/plugin.zip",
+          "sha256": "ef32373546bff04d9385dc86ef5d981c46b85d89c66f5ca823c7a9f117578c10",
+          "trek": ">=5.1.4 <5.2.0 || 5.3.0 || 5.3.1",
+          "size": 22599,
+          "apiVersion": 1,
+          "nativeModules": false,
+          "publishedAt": "2026-12-29T07:26:33.604Z"
+        },
+        {
           "version": "0.1.1",
           "gitTag": "v0.1.1",
           "commitSha": "c7d0f87c05b345ebc86b8a8072ff1906ea1d739e",
@@ -1002,7 +1045,7 @@
       "reviewedAt": "2026-11-23",
       "boundOwner": "karmazin",
       "downloadCount": 39,
-      "screenshotUrl": "https://raw.githubusercontent.com/karmazin/simcardo-connectivity/c7d0f87c05b345ebc86b8a8072ff1906ea1d739e/docs/screenshot.png"
+      "screenshotUrl": "https://raw.githubusercontent.com/karmazin/simcardo-connectivity/50da4731aa7cd572bcd783b4199b7f631d8d52a9/docs/screenshot.png"
     },
     {
       "id": "suica-saver",
@@ -1461,6 +1504,19 @@
       "type": "trip-page",
       "versions": [
         {
+          "version": "0.2.1",
+          "gitTag": "v0.2.1",
+          "commitSha": "0519ad86fe80269151368ec595fa41c1afc1390b",
+          "downloadUrl": "https://github.com/aangelisc/trek-timeline/releases/download/v0.2.1/plugin.zip",
+          "sha256": "4d752c5d5e2dc4c9c21bd448e498098d083376f1f3e3a464143a7634d3fdf4e3",
+          "trek": ">=4.0.0 <6.0.0",
+          "size": 51470,
+          "apiVersion": 1,
+          "nativeModules": false,
+          "publishedAt": "2026-12-31T13:26:01.102Z",
+          "signature": "JlbwIgrsXGEnKJSdYYodH+zKxkXSSYKhXoBPFcLChWhUMVhPk0TvI+fX2yulSDERMAR5AuCHBYp083heRmcqBg=="
+        },
+        {
           "version": "0.2.0",
           "gitTag": "v0.2.0",
           "commitSha": "5a776fc4cc1cfeb6b407451d08b5d6720c8abb5b",
@@ -1518,7 +1574,7 @@
       "reviewedAt": "2026-10-25",
       "boundOwner": "aangelisc",
       "downloadCount": 1273,
-      "screenshotUrl": "https://raw.githubusercontent.com/aangelisc/trek-timeline/5a776fc4cc1cfeb6b407451d08b5d6720c8abb5b/docs/screenshot.png"
+      "screenshotUrl": "https://raw.githubusercontent.com/aangelisc/trek-timeline/0519ad86fe80269151368ec595fa41c1afc1390b/docs/screenshot.png"
     },
     {
       "id": "trek-vox-plugin",
@@ -2233,6 +2289,19 @@
       "type": "page",
       "versions": [
         {
+          "version": "1.2.0",
+          "gitTag": "v1.2.0",
+          "commitSha": "3e4a61742b894a2d4e1f3b836281b88d45c95fd8",
+          "downloadUrl": "https://github.com/sy-records/trek-plugin-visa-manager/releases/download/v1.2.0/plugin.zip",
+          "sha256": "b25d8987fdc1c8355eb28743f51b5bb4a708f385bc88f91f9d70d23ec3f0c8bd",
+          "trek": ">=5.0.0 <6.0.0",
+          "size": 84970,
+          "apiVersion": 1,
+          "nativeModules": false,
+          "publishedAt": "2026-12-30T03:10:53.697Z",
+          "signature": "1Wkz5pu3ZR/gcY5OS9k+9jQHh1A8YiWuU1AhfQxCePEMkGwxh6I6KlVzWhC/NiaCG6i2sbW7g13Wz8Hn3IsDBQ=="
+        },
+        {
           "version": "1.1.2",
           "gitTag": "v1.1.2",
           "commitSha": "f1eca8ca5c6dfae4dc00547bd60eb80f246d268b",
@@ -2265,7 +2334,7 @@
       "reviewedAt": "2026-11-25",
       "boundOwner": "sy-records",
       "downloadCount": 241,
-      "screenshotUrl": "https://raw.githubusercontent.com/sy-records/trek-plugin-visa-manager/f1eca8ca5c6dfae4dc00547bd60eb80f246d268b/docs/screenshot.png"
+      "screenshotUrl": "https://raw.githubusercontent.com/sy-records/trek-plugin-visa-manager/3e4a61742b894a2d4e1f3b836281b88d45c95fd8/docs/screenshot.png"
     },
     {
       "id": "wanderlog-import",
