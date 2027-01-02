@@ -7,9 +7,23 @@
   "type": "page",
   "versions": [
     {
+      "version": "0.3.6",
+      "gitTag": "v0.3.6",
+      "commitSha": "f11f430f1fa9705556d110aba29c2858e542b701",
+      "downloadUrl": "https://github.com/Tangerineeew/fieldnotes/releases/download/v0.3.6/plugin.zip",
+      "sha256": "37110a77f0dd9f49be7c644439a1efd2980d365b1c77f3234b20755d31ff2ddc",
+      "trek": ">=4.1.0",
+      "size": 3085102,
+      "apiVersion": 1,
+      "nativeModules": false,
+      "publishedAt": "2026-12-31T19:23:27.398Z",
+      "operatorEgress": true,
+      "signature": "ro/6q+Zc46WtS1yS/tm2eWhKSzav1mwM9wSbtPM2viBRnux0XRs84LV3CL6EmmwzJ6lypv5xEssSePVm7na8AQ=="
+    },
+    {
       "version": "0.3.4",
       "gitTag": "v0.3.4",
-      "commitSha": "6cb705ddeadb1cf09e8000bac5eb61fc720033e1",
+      "commitSha": "46cbf9b137c5b15b17dc85add91e633b9f0f27ad",
       "downloadUrl": "https://github.com/Tangerineeew/fieldnotes/releases/download/v0.3.4/plugin.zip",
       "sha256": "c2455cff45a84fc7224720bbee811c9d0dc08bca0a4f0a1df1a138a0a583bf8b",
       "trek": ">=4.1.0",
